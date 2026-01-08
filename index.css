@@ -1,0 +1,26 @@
+body {
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+main {
+  width: 320px;
+}
+
+card {
+  display: block;
+  background-color: #fff6dc;
+  border-radius: 5rem;
+  overflow: hidden;
+}
+
+/* IMMAGINE */
+card img {
+  width: 500px;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
